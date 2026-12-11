@@ -1,0 +1,454 @@
+{
+  "authority": "thesis/latex_v1_13_style_cleanup",
+  "values": [
+    {
+      "display": "grouped.F1_YEAR.mae",
+      "value": 6.319297986173997,
+      "source": "data/processed/supervisor_confirmed_update_v1/year_controlled_grouped_cv_metrics.csv",
+      "field": "F1_YEAR/mae",
+      "stage": "3–5"
+    },
+    {
+      "display": "grouped.F1_YEAR.rmse",
+      "value": 10.735396139258059,
+      "source": "data/processed/supervisor_confirmed_update_v1/year_controlled_grouped_cv_metrics.csv",
+      "field": "F1_YEAR/rmse",
+      "stage": "3–5"
+    },
+    {
+      "display": "grouped.F1_YEAR.mean_prediction_bias",
+      "value": -0.002629692590253845,
+      "source": "data/processed/supervisor_confirmed_update_v1/year_controlled_grouped_cv_metrics.csv",
+      "field": "F1_YEAR/mean_prediction_bias",
+      "stage": "3–5"
+    },
+    {
+      "display": "grouped.F3_YEAR.mae",
+      "value": 6.228854664353637,
+      "source": "data/processed/supervisor_confirmed_update_v1/year_controlled_grouped_cv_metrics.csv",
+      "field": "F3_YEAR/mae",
+      "stage": "3–5"
+    },
+    {
+      "display": "grouped.F3_YEAR.rmse",
+      "value": 10.837427599786702,
+      "source": "data/processed/supervisor_confirmed_update_v1/year_controlled_grouped_cv_metrics.csv",
+      "field": "F3_YEAR/rmse",
+      "stage": "3–5"
+    },
+    {
+      "display": "grouped.F3_YEAR.mean_prediction_bias",
+      "value": -0.10227614847687706,
+      "source": "data/processed/supervisor_confirmed_update_v1/year_controlled_grouped_cv_metrics.csv",
+      "field": "F3_YEAR/mean_prediction_bias",
+      "stage": "3–5"
+    },
+    {
+      "display": "grouped.LEX_YEAR.mae",
+      "value": 6.071667069242872,
+      "source": "data/processed/supervisor_confirmed_update_v1/year_controlled_grouped_cv_metrics.csv",
+      "field": "LEX_YEAR/mae",
+      "stage": "3–5"
+    },
+    {
+      "display": "grouped.LEX_YEAR.rmse",
+      "value": 10.81823873302413,
+      "source": "data/processed/supervisor_confirmed_update_v1/year_controlled_grouped_cv_metrics.csv",
+      "field": "LEX_YEAR/rmse",
+      "stage": "3–5"
+    },
+    {
+      "display": "grouped.LEX_YEAR.mean_prediction_bias",
+      "value": -0.11880740471697522,
+      "source": "data/processed/supervisor_confirmed_update_v1/year_controlled_grouped_cv_metrics.csv",
+      "field": "LEX_YEAR/mean_prediction_bias",
+      "stage": "3–5"
+    },
+    {
+      "display": "grouped.H3_YEAR.mae",
+      "value": 6.073578395843935,
+      "source": "data/processed/supervisor_confirmed_update_v1/year_controlled_grouped_cv_metrics.csv",
+      "field": "H3_YEAR/mae",
+      "stage": "3–5"
+    },
+    {
+      "display": "grouped.H3_YEAR.rmse",
+      "value": 10.753411492552521,
+      "source": "data/processed/supervisor_confirmed_update_v1/year_controlled_grouped_cv_metrics.csv",
+      "field": "H3_YEAR/rmse",
+      "stage": "3–5"
+    },
+    {
+      "display": "grouped.H3_YEAR.mean_prediction_bias",
+      "value": -0.1674103260738189,
+      "source": "data/processed/supervisor_confirmed_update_v1/year_controlled_grouped_cv_metrics.csv",
+      "field": "H3_YEAR/mean_prediction_bias",
+      "stage": "3–5"
+    },
+    {
+      "display": "eligible_tracks",
+      "value": 1014,
+      "source": "data/processed/pre_model_analysis_ready_v1/cohort_summary.csv",
+      "field": "cohort=550k_52w,tracks",
+      "stage": "1,5,6"
+    },
+    {
+      "display": "benchmark.mean.mae",
+      "value": 8.839,
+      "source": "thesis/latex_v1_13_style_cleanup/tables/table_principal_model_results.tex",
+      "field": "Training-fold mean benchmark/mae",
+      "stage": "3,5"
+    },
+    {
+      "display": "benchmark.mean.rmse",
+      "value": 12.54,
+      "source": "thesis/latex_v1_13_style_cleanup/tables/table_principal_model_results.tex",
+      "field": "Training-fold mean benchmark/rmse",
+      "stage": "3,5"
+    },
+    {
+      "display": "benchmark.median.mae",
+      "value": 6.599,
+      "source": "thesis/latex_v1_13_style_cleanup/tables/table_principal_model_results.tex",
+      "field": "Training-fold median (zero)/mae",
+      "stage": "3,5"
+    },
+    {
+      "display": "benchmark.median.rmse",
+      "value": 14.164,
+      "source": "thesis/latex_v1_13_style_cleanup/tables/table_principal_model_results.tex",
+      "field": "Training-fold median (zero)/rmse",
+      "stage": "3,5"
+    },
+    {
+      "display": "temporal.2020.F1_YEAR.mae",
+      "value": 4.571110457937799,
+      "source": "data/processed/supervisor_confirmed_update_v1/year_controlled_temporal_metrics.csv",
+      "field": "test_2020/F1_YEAR/mae",
+      "stage": "5"
+    },
+    {
+      "display": "temporal.2020.F1_YEAR.rmse",
+      "value": 9.15371196930715,
+      "source": "data/processed/supervisor_confirmed_update_v1/year_controlled_temporal_metrics.csv",
+      "field": "test_2020/F1_YEAR/rmse",
+      "stage": "5"
+    },
+    {
+      "display": "temporal.2020.F3_YEAR.mae",
+      "value": 4.774333441457834,
+      "source": "data/processed/supervisor_confirmed_update_v1/year_controlled_temporal_metrics.csv",
+      "field": "test_2020/F3_YEAR/mae",
+      "stage": "5"
+    },
+    {
+      "display": "temporal.2020.F3_YEAR.rmse",
+      "value": 9.529474639018002,
+      "source": "data/processed/supervisor_confirmed_update_v1/year_controlled_temporal_metrics.csv",
+      "field": "test_2020/F3_YEAR/rmse",
+      "stage": "5"
+    },
+    {
+      "display": "temporal.2020.H3_YEAR.mae",
+      "value": 3.940942067918159,
+      "source": "data/processed/supervisor_confirmed_update_v1/year_controlled_temporal_metrics.csv",
+      "field": "test_2020/H3_YEAR/mae",
+      "stage": "5"
+    },
+    {
+      "display": "temporal.2020.H3_YEAR.rmse",
+      "value": 8.438314083313275,
+      "source": "data/processed/supervisor_confirmed_update_v1/year_controlled_temporal_metrics.csv",
+      "field": "test_2020/H3_YEAR/rmse",
+      "stage": "5"
+    },
+    {
+      "display": "temporal.2020.LEX_YEAR.mae",
+      "value": 4.105398550332386,
+      "source": "data/processed/supervisor_confirmed_update_v1/year_controlled_temporal_metrics.csv",
+      "field": "test_2020/LEX_YEAR/mae",
+      "stage": "5"
+    },
+    {
+      "display": "temporal.2020.LEX_YEAR.rmse",
+      "value": 8.848436075977531,
+      "source": "data/processed/supervisor_confirmed_update_v1/year_controlled_temporal_metrics.csv",
+      "field": "test_2020/LEX_YEAR/rmse",
+      "stage": "5"
+    },
+    {
+      "display": "temporal.2019.F1_YEAR.mae",
+      "value": 6.9376436381080495,
+      "source": "data/processed/supervisor_confirmed_update_v1/year_controlled_temporal_metrics.csv",
+      "field": "validation_2019/F1_YEAR/mae",
+      "stage": "5"
+    },
+    {
+      "display": "temporal.2019.F1_YEAR.rmse",
+      "value": 11.136538474273973,
+      "source": "data/processed/supervisor_confirmed_update_v1/year_controlled_temporal_metrics.csv",
+      "field": "validation_2019/F1_YEAR/rmse",
+      "stage": "5"
+    },
+    {
+      "display": "temporal.2019.F3_YEAR.mae",
+      "value": 7.005938436206594,
+      "source": "data/processed/supervisor_confirmed_update_v1/year_controlled_temporal_metrics.csv",
+      "field": "validation_2019/F3_YEAR/mae",
+      "stage": "5"
+    },
+    {
+      "display": "temporal.2019.F3_YEAR.rmse",
+      "value": 11.445152302750039,
+      "source": "data/processed/supervisor_confirmed_update_v1/year_controlled_temporal_metrics.csv",
+      "field": "validation_2019/F3_YEAR/rmse",
+      "stage": "5"
+    },
+    {
+      "display": "temporal.2019.H3_YEAR.mae",
+      "value": 7.296008552857276,
+      "source": "data/processed/supervisor_confirmed_update_v1/year_controlled_temporal_metrics.csv",
+      "field": "validation_2019/H3_YEAR/mae",
+      "stage": "5"
+    },
+    {
+      "display": "temporal.2019.H3_YEAR.rmse",
+      "value": 11.805099960379842,
+      "source": "data/processed/supervisor_confirmed_update_v1/year_controlled_temporal_metrics.csv",
+      "field": "validation_2019/H3_YEAR/rmse",
+      "stage": "5"
+    },
+    {
+      "display": "temporal.2019.LEX_YEAR.mae",
+      "value": 7.103887658229918,
+      "source": "data/processed/supervisor_confirmed_update_v1/year_controlled_temporal_metrics.csv",
+      "field": "validation_2019/LEX_YEAR/mae",
+      "stage": "5"
+    },
+    {
+      "display": "temporal.2019.LEX_YEAR.rmse",
+      "value": 11.699956445224416,
+      "source": "data/processed/supervisor_confirmed_update_v1/year_controlled_temporal_metrics.csv",
+      "field": "validation_2019/LEX_YEAR/rmse",
+      "stage": "5"
+    },
+    {
+      "display": "lexical.mae.gain",
+      "value": 0.15718759511076552,
+      "source": "data/processed/supervisor_confirmed_update_v1/year_controlled_lexical_uncertainty.csv",
+      "field": "mae/observed_difference",
+      "stage": "3,4"
+    },
+    {
+      "display": "lexical.mae.low",
+      "value": -0.0014481138915817691,
+      "source": "data/processed/supervisor_confirmed_update_v1/year_controlled_lexical_uncertainty.csv",
+      "field": "mae/ci_2_5",
+      "stage": "3,4"
+    },
+    {
+      "display": "lexical.mae.high",
+      "value": 0.31622829672663905,
+      "source": "data/processed/supervisor_confirmed_update_v1/year_controlled_lexical_uncertainty.csv",
+      "field": "mae/ci_97_5",
+      "stage": "3,4"
+    },
+    {
+      "display": "lexical.rmse.gain",
+      "value": 0.01918886676257081,
+      "source": "data/processed/supervisor_confirmed_update_v1/year_controlled_lexical_uncertainty.csv",
+      "field": "rmse/observed_difference",
+      "stage": "3,4"
+    },
+    {
+      "display": "lexical.rmse.low",
+      "value": -0.2290249555784914,
+      "source": "data/processed/supervisor_confirmed_update_v1/year_controlled_lexical_uncertainty.csv",
+      "field": "rmse/ci_2_5",
+      "stage": "3,4"
+    },
+    {
+      "display": "lexical.rmse.high",
+      "value": 0.2603359277344416,
+      "source": "data/processed/supervisor_confirmed_update_v1/year_controlled_lexical_uncertainty.csv",
+      "field": "rmse/ci_97_5",
+      "stage": "3,4"
+    },
+    {
+      "display": "h3.roc_auc",
+      "value": 0.9248623348017622,
+      "source": "data/processed/supervisor_confirmed_update_v1/year_controlled_h3_binary_metrics.csv",
+      "field": "all_oof/roc_auc",
+      "stage": "5 technical"
+    },
+    {
+      "display": "h3.pr_auc",
+      "value": 0.8815996670343127,
+      "source": "data/processed/supervisor_confirmed_update_v1/year_controlled_h3_binary_metrics.csv",
+      "field": "all_oof/pr_auc",
+      "stage": "5 technical"
+    },
+    {
+      "display": "h3.accuracy",
+      "value": 0.903353057199211,
+      "source": "data/processed/supervisor_confirmed_update_v1/year_controlled_h3_binary_metrics.csv",
+      "field": "all_oof/accuracy",
+      "stage": "5 technical"
+    },
+    {
+      "display": "h3.precision_positive_predictive_value",
+      "value": 0.8803418803418803,
+      "source": "data/processed/supervisor_confirmed_update_v1/year_controlled_h3_binary_metrics.csv",
+      "field": "all_oof/precision_positive_predictive_value",
+      "stage": "5 technical"
+    },
+    {
+      "display": "h3.recall_sensitivity",
+      "value": 0.9074889867841409,
+      "source": "data/processed/supervisor_confirmed_update_v1/year_controlled_h3_binary_metrics.csv",
+      "field": "all_oof/recall_sensitivity",
+      "stage": "5 technical"
+    },
+    {
+      "display": "h3.specificity",
+      "value": 0.9,
+      "source": "data/processed/supervisor_confirmed_update_v1/year_controlled_h3_binary_metrics.csv",
+      "field": "all_oof/specificity",
+      "stage": "5 technical"
+    },
+    {
+      "display": "h3.positive.n_positive",
+      "value": 454.0,
+      "source": "data/processed/supervisor_confirmed_update_v1/year_controlled_h3_positive_count_metrics.csv",
+      "field": "all_oof/n_positive",
+      "stage": "5 technical"
+    },
+    {
+      "display": "h3.positive.mae_positive_count",
+      "value": 11.835285991934603,
+      "source": "data/processed/supervisor_confirmed_update_v1/year_controlled_h3_positive_count_metrics.csv",
+      "field": "all_oof/mae_positive_count",
+      "stage": "5 technical"
+    },
+    {
+      "display": "h3.positive.rmse_positive_count",
+      "value": 15.250705133492392,
+      "source": "data/processed/supervisor_confirmed_update_v1/year_controlled_h3_positive_count_metrics.csv",
+      "field": "all_oof/rmse_positive_count",
+      "stage": "5 technical"
+    },
+    {
+      "display": "observation_window",
+      "value": [
+        1,
+        4
+      ],
+      "source": "thesis/latex_v1_13_style_cleanup/chapters/03_methods.tex",
+      "field": "§3.5 X definition, categorical X=1–4",
+      "stage": "1–6"
+    },
+    {
+      "display": "outcome_window",
+      "value": [
+        5,
+        52
+      ],
+      "source": "thesis/latex_v1_13_style_cleanup/chapters/03_methods.tex",
+      "field": "§3.5 Y52 definition, count=0–48 including later presence",
+      "stage": "1–6"
+    },
+    {
+      "display": "temporal_train_n",
+      "value": 628,
+      "source": "thesis/latex_v1_13_style_cleanup/chapters/03_methods.tex",
+      "field": "§3.13 2017–2018 training cohort",
+      "stage": "5"
+    },
+    {
+      "display": "temporal_2019_n",
+      "value": 341,
+      "source": "thesis/latex_v1_13_style_cleanup/chapters/03_methods.tex",
+      "field": "§3.13 validation cohort",
+      "stage": "5"
+    },
+    {
+      "display": "temporal_2020_n",
+      "value": 45,
+      "source": "thesis/latex_v1_13_style_cleanup/chapters/03_methods.tex",
+      "field": "§3.13 stress cohort",
+      "stage": "5"
+    },
+    {
+      "display": "folds",
+      "value": 5,
+      "source": "thesis/latex_v1_13_style_cleanup/chapters/03_methods.tex",
+      "field": "§3.13 five-fold grouped validation",
+      "stage": "5"
+    },
+    {
+      "display": "protected_components",
+      "value": 276,
+      "source": "data/processed/supervisor_confirmed_update_v1/year_controlled_lexical_uncertainty.csv",
+      "field": "n_clusters",
+      "stage": "3–5 technical"
+    },
+    {
+      "display": "bootstrap_resamples",
+      "value": 5000,
+      "source": "data/processed/supervisor_confirmed_update_v1/year_controlled_lexical_uncertainty.csv",
+      "field": "bootstrap_replicates",
+      "stage": "3,4 technical"
+    },
+    {
+      "display": "zero_future_tracks",
+      "value": 560,
+      "source": "thesis/latex_v1_13_style_cleanup/chapters/04_results.tex",
+      "field": "§4.1 zero Y52",
+      "stage": "5 technical"
+    },
+    {
+      "display": "zero_future_pct",
+      "value": 55.23,
+      "source": "thesis/latex_v1_13_style_cleanup/chapters/04_results.tex",
+      "field": "§4.1 zero Y52 percentage",
+      "stage": "5 technical"
+    },
+    {
+      "display": "audio_mae_gain",
+      "value": 0.09044332182036019,
+      "source": "data/processed/supervisor_confirmed_update_v1/year_controlled_grouped_cv_metrics.csv",
+      "field": "F1_YEAR MAE minus F3_YEAR MAE (arithmetic only)",
+      "stage": "3,4,6"
+    },
+    {
+      "display": "early_vs_median_mae_gain",
+      "value": 0.2793213432145629,
+      "source": "data/processed/supervisor_confirmed_update_v1/year_controlled_grouped_cv_metrics.csv",
+      "field": "zero benchmark MAE = mean observed Y52; minus F1_YEAR MAE",
+      "stage": "3"
+    }
+  ],
+  "source_sha256": {
+    "data/processed/supervisor_confirmed_update_v1/year_controlled_grouped_cv_metrics.csv": "6d97e82b5865f414814abe384f2431afeb43bd6d31e0fe3c60b84c1f7fd3986f",
+    "data/processed/pre_model_analysis_ready_v1/cohort_summary.csv": "18977b0ee5a15c2c4af796b4730d641f57ed7e7cb2f73c9f2c314db5b028b55b",
+    "thesis/latex_v1_13_style_cleanup/tables/table_principal_model_results.tex": "0ff0061dfdc5625752876e9954955eea12967fa712250f0cd5528ed94fb2d473",
+    "data/processed/supervisor_confirmed_update_v1/year_controlled_temporal_metrics.csv": "2b760dd6336ce4601ca34335e90ecdcb1fae73cdf885a09eedabbba48176ae37",
+    "data/processed/supervisor_confirmed_update_v1/year_controlled_lexical_uncertainty.csv": "66fb388b197f6cb79ce7cce1e6e988e41d69a6974f2add56d8973392c43c5e51",
+    "data/processed/supervisor_confirmed_update_v1/year_controlled_h3_binary_metrics.csv": "dd7ea205153f5997f52d7acb2fe4efc43e253535e0a98b07d2599c8f86664d85",
+    "data/processed/supervisor_confirmed_update_v1/year_controlled_h3_positive_count_metrics.csv": "dcee15370141fad01e88ce6fc9c0957e56e51564a54f368c4009ec0171dc1cf1",
+    "thesis/latex_v1_13_style_cleanup/chapters/03_methods.tex": "7bd9384f0e7b8f4c5a1f7df66f00ccd38d5b006d28ce059031db14afe2ebcbdb",
+    "thesis/latex_v1_13_style_cleanup/chapters/04_results.tex": "d8d2b43966855bcc23292f79c423464830986869d712979b26916ead3558f711",
+    "thesis/latex_v1_13_style_cleanup/chapters/05_discussion.tex": "c6b67087ace4012c622080fb39422da5c0c0c09a6b1257ba2b5af807a427c124",
+    "thesis/latex_v1_13_style_cleanup/main.pdf": "d3d4a22e9b0f82b6942e476ade242b78975ac67b3b39f4e98ce982465e2cb4de",
+    "thesis/latex_v1_13_style_cleanup/frontmatter/summary.tex": "502de4f255c1a5269a235d416e30e37872c686f90bf22b0ee9f4437f727e741d",
+    "thesis/latex_v1_13_style_cleanup/chapters/06_conclusion.tex": "2a8b1b23513bb26c0e4a3ad366a64ae8918a1efbb795e48f36647e137448ec79",
+    "thesis/latex_v1_13_style_cleanup/tables/table_robustness_summary.tex": "a40ed95633319dbd95da4b219fd693b440d0de9b132b2de44d4646aa7d7cdfb8",
+    "notebooks/final_thesis_v2/01_data_sources_audit_and_cohort.ipynb": "07b5c184b6115846737edaf97a7477c880c53953887aa83e51d7e950553c8d99",
+    "notebooks/final_thesis_v2/02_outcome_construction_and_eda.ipynb": "b12a64a1f28890138e447150c238f2225f05649c47b9f79f89e4b98b49b0a07f",
+    "notebooks/final_thesis_v2/03_feature_selection_and_benchmarks.ipynb": "1b3bc9cd55ea9e0b715eb8064cb1bff012ae424c23c146a59e7a7a7494488987",
+    "notebooks/final_thesis_v2/04_lyrics_tfidf_and_hurdle.ipynb": "f23f6496b56b2fa6664005f67efc4a8269ffafe97f2957b572859804982988eb",
+    "notebooks/final_thesis_v2/05_nonlinear_ml_comparisons.ipynb": "15d85048e7f46dd577aa738490a034f777bd43f51441b67e00595fb2d19ae575",
+    "notebooks/final_thesis_v2/06_robustness_inference_and_final_results.ipynb": "249d9c12ed32566e1f771ed0a49649dc140666bc50e21240ef6cd19d01409fe3"
+  },
+  "note": "Only existing aggregate results copied; model-error differences are arithmetic. Timeline examples are invented and labelled illustrative."
+}
