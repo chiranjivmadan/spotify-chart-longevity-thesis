@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="An interactive research story about predicting chart presence after a song enters the Spotify Global Top 200. A University of Pisa master's thesis by Chiranjiv Madan.">
+  <meta name="theme-color" content="#111914">
+  <title>After the entry — Spotify chart longevity</title>
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css">
+  <script defer src="data/aggregates.js"></script>
+  <script defer src="assets/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#story">Skip to the story</a>
+  <div class="app-shell">
+    <header class="app-header">
+      <a class="brand" href="#question" aria-label="After the entry, story beginning"><img src="assets/mark.svg" width="25" height="27" alt=""><span>After the entry<span class="brand-sub">A chart-longevity research story</span></span></a>
+      <nav class="top-nav" aria-label="Story sections" id="top-nav"></nav>
+      <a class="lab-nav" href="chart-lab.html" aria-label="Open the hands-on chart journey lab">✦ Try the chart lab</a>
+      <div class="mode-switch" role="group" aria-label="Explanation level">
+        <button type="button" id="mode-simple" data-mode="simple" aria-pressed="true">Story</button>
+        <button type="button" id="mode-technical" data-mode="technical" aria-pressed="false">Methods</button>
+      </div>
+    </header>
+    <main id="story" tabindex="-1" aria-label="Interactive thesis story"></main>
+    <footer class="story-footer">
+      <div class="credit">Chiranjiv Madan <span>University of Pisa · Master's research</span></div>
+      <div class="progress" aria-label="Story progress"><span id="progress-text">1 of 6</span><div id="progress-dots" class="progress-dots"></div></div>
+      <div class="story-controls"><button class="text-button restart" id="restart" type="button">Restart story</button><button class="button back" id="back" type="button">← Back</button><button class="button primary next" id="next" type="button">Start story <span aria-hidden="true">→</span></button></div>
+      <p class="independence">Independent academic research using Spotify chart-related data. Not affiliated with or endorsed by Spotify.</p>
+    </footer>
+  </div>
+  <div id="announcer" class="sr-only" role="status" aria-live="polite"></div>
+  <noscript><div class="noscript">Enable JavaScript to explore this interactive story. The research studies 1,014 already-charted songs and finds that early chart persistence carries most of the examined predictive information. Audio adds little, and lyric summaries add a small, uncertain increment.</div></noscript>
+</body>
+</html>
