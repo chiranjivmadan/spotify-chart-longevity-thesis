@@ -44,7 +44,7 @@ Early chart persistence supplies most of the examined predictive information. Au
 
 From the repository root, run the tested **synthetic demonstration** with `python examples/synthetic_workflow.py`. It uses invented tracks, needs no thesis data or third-party packages, and does not reproduce thesis results. The six thesis notebooks require separately obtained external data and 61 omitted processed artifacts; **a complete public rebuild has not been tested**. Setup and execution instructions are in the linked supporting documentation.
 
-Raw datasets, lyrics, processed track-level files, saved predictions and the thesis PDF are excluded from this repository. The thesis PDF is intentionally not included here. A direct University of Pisa ETD record link can be added once the thesis record is published.
+Raw datasets, lyrics, processed track-level files, saved predictions and the thesis PDF are excluded from this repository. The thesis PDF is intentionally not included here. Read the full thesis in the [University of Pisa thesis archive](https://etd.adm.unipi.it/t/etd-09262026-164854/).
 
 ## Licence
 
